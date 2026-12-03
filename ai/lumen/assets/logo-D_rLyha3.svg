@@ -1,0 +1,23 @@
+<svg role="img" aria-label="Lumen" width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- The Intelligence gradient: yellow, spring green, sky blue, deep blue. Same stops as gradient.haloRing. -->
+    <radialGradient id="lumen-orb" cx="132" cy="124" r="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD54A"/>
+      <stop offset="0.38" stop-color="#86EA63"/>
+      <stop offset="0.72" stop-color="#AAC2FE"/>
+      <stop offset="1" stop-color="#0853B6"/>
+    </radialGradient>
+    <linearGradient id="lumen-ring" x1="30" y1="290" x2="290" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0853B6"/>
+      <stop offset="0.35" stop-color="#AAC2FE"/>
+      <stop offset="0.7" stop-color="#86EA63"/>
+      <stop offset="1" stop-color="#FFD54A"/>
+    </linearGradient>
+  </defs>
+  <!-- The orb: a sphere lit from its upper left. -->
+  <circle cx="160" cy="160" r="84" fill="url(#lumen-orb)"/>
+  <!-- The orbit: 280 degrees of light, open at the upper right. -->
+  <path d="M291.5 148.5A132 132 0 1 1 171.5 28.5" stroke="url(#lumen-ring)" stroke-width="22" stroke-linecap="round"/>
+  <!-- The spark that left the orbit. -->
+  <circle cx="253.3" cy="66.7" r="16" fill="#FFD54A"/>
+</svg>

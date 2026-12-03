@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio - Gustavo Colorado</title>
+<meta name="description" content="Lead Product Designer / Senior UX/UI Strategist. Case studies 2015–2026.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,600;0,800;1,600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zfqxt2yzzs");
+</script>
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:6rem;background:#050d33}
+body{margin:0;overflow-x:clip;background:transparent!important;color:#fff;font-family:'Montserrat',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+:root{color-scheme:dark}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+#ov{position:fixed;inset:0;z-index:40;overflow-y:auto;background:rgba(5,13,51,.92);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);opacity:0;visibility:hidden;transform:translateY(48px);transition:.45s}
+#ov.open{opacity:1;visibility:visible;transform:none}
+#lb{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:1rem;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);cursor:zoom-out;opacity:0;visibility:hidden;transition:.3s}
+#lb.open{opacity:1;visibility:visible}#lb img{max-height:90vh;max-width:100%;border-radius:1rem;transform:scale(.94);transition:.35s}#lb.open img{transform:none}
+:focus-visible{outline:2px solid #9B8CFF;outline-offset:3px}
+a.mag,button.mag{transition:transform .4s cubic-bezier(.22,1,.36,1),background-color .35s ease,color .35s ease,border-color .35s ease,box-shadow .4s ease}
+a.mag:hover,button.mag:hover{transform:translateY(-2px);box-shadow:0 10px 26px -10px rgba(84,47,245,.65)}
+a.mag:active,button.mag:active{transform:translateY(0) scale(.98);box-shadow:none}
+@media (prefers-reduced-motion:reduce){a.mag:hover,button.mag:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.nofr{background:none!important;border-color:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;overflow:visible!important}
+.nofr80{width:80%!important;margin-inline:auto}
+.nofr96{width:96%!important;margin-inline:auto}
+.nofr img,.nofr:hover img{object-fit:contain!important;transform:none!important}
+</style>
+</head>
+<body>
+<div aria-hidden="true" class="fixed inset-0 -z-10">
+  <div class="absolute -left-40 -top-40 h-[40rem] w-[40rem] rounded-full bg-[#1F76FF]/20 blur-[140px]"></div>
+  <div class="absolute -bottom-52 -right-32 h-[36rem] w-[36rem] rounded-full bg-[#542FF5]/25 blur-[140px]"></div>
+  <canvas id="bg" class="h-full w-full"></canvas>
+</div>
+
+<header class="fixed inset-x-0 top-0 z-30 border-b border-white/10 bg-[#050d33]/40 backdrop-blur-xl" style="padding-top:env(safe-area-inset-top,0px)">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
+    <a href="#top" class="font-bold tracking-tight">Gustavo Colorado</a>
+    <div class="flex items-center gap-1 text-sm">
+      <a href="#work" class="mag hidden rounded-full border border-white/20 px-6 py-3 text-sm font-semibold transition-colors hover:border-[#9B8CFF] sm:inline-flex">Case studies</a>
+      <a href="#contact" class="mag rounded-full bg-[#542FF5] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-[#050d33]">Contact me</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top" class="mx-auto max-w-6xl px-5 pt-32">
+  <section class="grid items-center gap-10 pb-20 lg:grid-cols-2">
+    <div>
+      <p class="text-sm text-white/50">Gustavo Colorado</p>
+      <h1 class="mt-4 text-5xl leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl"><span class="font-extrabold">Lead Product Designer</span><span class="-mb-2 mt-1 block overflow-hidden pb-2 font-light text-[#9B8CFF]"><span id="rot" class="inline-block">Hands On</span></span></h1>
+      <blockquote class="mt-8 max-w-lg border-l-2 border-white/25 pl-5"><p class="text-[14px] leading-relaxed text-white/70"><span class="font-semibold text-white/90">With 11+ years and 7+ years leading teams,</span> I specialize in complex FinTech, EdTech, and enterprise SaaS environments. I combine behavioral design, inclusive UX (AA), and scalable design systems to turn intricate risk, fraud, and transactional workflows into intuitive digital products.</p></blockquote>
+      
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#work" class="mag rounded-full bg-[#542FF5] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-[#050d33]">View case studies</a>
+        <a href="#contact" class="mag rounded-full border border-white/20 px-6 py-3 text-sm font-semibold transition-colors hover:border-[#9B8CFF]">Say hello</a>
+      </div>
+    </div>
+    <div id="portrait" class="max-sm:hidden order-first relative -mt-6 mr-auto h-[280px] w-[280px] max-w-full sm:mx-auto sm:mt-0 sm:h-[540px] sm:w-full sm:max-w-md lg:order-none lg:mx-auto lg:mt-0 lg:h-[640px] lg:max-w-none">
+      <div id="pDisc" class="max-sm:hidden absolute left-[7%] top-[12%] aspect-square w-[86%] rounded-full bg-[#542FF5] opacity-80 blur-[70px]"></div>
+      <div id="pRing" class="max-sm:hidden absolute left-[34%] top-[40%] aspect-square w-[58%] rounded-full bg-[#9B8CFF] opacity-40 blur-[80px]"></div>
+      <div class="pointer-events-none absolute left-[7%] top-[12%] aspect-square w-[86%]" aria-hidden="true"><svg id="pS1" class="absolute left-[-2%] top-[-1%] w-[104%]" viewBox="0 0 100 100" fill="none"><g id="rGrid" fill="none" stroke="#E5E1FF" stroke-width=".25" opacity=".35"></g><polygon id="rArea" fill="#9B8CFF" fill-opacity=".22" stroke="#C9BFFF" stroke-width=".4" stroke-linejoin="round"/><g id="rDots" class="max-sm:hidden" fill="#fff" stroke="#542FF5" stroke-width=".4"></g></svg>
+      
+      </div>
+      <div id="pPhoto" class="absolute inset-x-0 bottom-0 flex h-[96%] justify-center"><img id="pImg" alt="Portrait of Gustavo Colorado" class="h-full w-auto max-w-none select-none object-contain" style="-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent)"></div>
+      
+      
+      
+      
+    </div>
+  </section>
+
+  <section id="work" class="py-16">
+    <div class="mb-8 flex items-baseline justify-between"><h2 class="text-2xl font-bold">Selected Work</h2><span class="text-white/40">2015 – 2026</span></div>
+    <div id="cards" class="grid gap-5 lg:grid-cols-2"></div>
+  </section>
+
+  <style>#lb{z-index:9999!important}</style>
+<section id="ai" class="py-16"><div class="mx-auto max-w-6xl px-5"><div class="mb-8 flex flex-wrap items-end justify-between gap-3"><div><span class="inline-flex rounded-full border border-[#9B8CFF]/40 bg-[#542FF5]/20 px-3 py-1 text-xs font-semibold text-[#9B8CFF]">AI</span><h2 class="mt-3 text-2xl font-bold md:text-3xl">Projects built with AI</h2></div><p class="max-w-md text-sm leading-relaxed text-white/60">Smaller builds where AI sped up the work and my judgment decided what shipped.</p></div><div id="ai-cards" class="grid gap-5 md:grid-cols-3"></div></div></section>
+<section id="skills" aria-labelledby="skills-h" class="relative left-1/2 mb-8 w-screen -translate-x-1/2 border-y border-white/10 bg-white/[0.03] backdrop-blur-sm">
+    <div class="mx-auto max-w-6xl px-5 py-14">
+      <h2 id="skills-h" class="mb-10 text-2xl font-bold">Core Skills</h2>
+      <div id="focus" class="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-24 text-center">
+    <h2 class="text-4xl font-extrabold tracking-tight md:text-6xl">Let’s build something that moves the numbers.</h2>
+    <p class="mx-auto mt-4 max-w-md text-white/60">Open to Lead and Senior Product Design roles, and to design system and fintech projects.</p>
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <a href="mailto:coloradogustavo14@gmail.com" class="mag rounded-full bg-[#542FF5] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-[#050d33]">coloradogustavo14@gmail.com</a>
+      <a href="https://www.linkedin.com/in/gustavocolorado14/" target="_blank" rel="noreferrer" class="mag rounded-full border border-white/20 px-6 py-3 text-sm font-semibold hover:border-[#9B8CFF]">LinkedIn</a>
+      <a href="https://dribbble.com/hipsterlancer" target="_blank" rel="noreferrer" class="mag rounded-full border border-white/20 px-6 py-3 text-sm font-semibold hover:border-[#9B8CFF]">Dribbble</a>
+    </div>
+    <p class="mt-20 text-xs text-white/30">© 2026 Gustavo Colorado</p>
+  </section>
+</main>
+
+<div id="ov" role="dialog" aria-modal="true" aria-label="Case study"></div>
+<div id="lb"><img alt=""></div>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s);
+/* Images go in /assets/<case-id>/<file>. cover.png = card image, im[0] = case hero. */
+const C=[
+{id:"corvus",n:"Corvus Capital",s:"Corvus POC",t:"Behavioral Design",u:"POC / B2C / Innovation",r:"Lead Product Designer / Senior UX/UI Strategist",c:"Wealth management · Fintech",k:"Round-up Micro-Savings, Mobile UX, Dark UI",f:"Active users with a savings plan, and new users",wd:["UX Strategy","UI Design","Product Definition","End to End flow","Metrics"],
+os:[["The problem","Despite being a leading digital platform, Corvus faced a critical growth barrier because users limited themselves to basic transactions. As a result, user activation, 30-day retention, and monthly savings all fell short of target goals. The core issue stemmed from manual savings requiring too much effort and cognitive load, putting the platform at a disadvantage against competitors offering automated savings."],["The solution","We introduced Smart Savings Rules, starting with Round-up Micro-Savings as the lowest-friction entry point and laying the foundation for dynamic goal rules (such as emergency funds or trips) triggered by personal or market milestones. By turning spare change into an automated habit, we reduced decision fatigue and lifted activation, monthly savings volume, and 30-day retention."]],
+m:"Corvus Capital is a wealth management platform where users struggled to build manual savings habits. To remove that friction, I designed an end-to-end Round-up Micro-Savings feature grounded in Behavioral Economics, so users invest their daily spare change passively and effortlessly.",
+mt:[["Activation rate","45%","65%"],["Avg. monthly savings","$87","$150"],["30-day retention","62%","75%"]],
+im:["hero.png","strategy.png","dashboard.png","visual-system.png","user-flow.png"],
+sc:[["Product strategy & behavioral economics",["Status Quo Bias & Default Effect: once configured, the system works quietly in the background, with no active financial decisions needed.","Mitigated Loss Aversion: saving small, incremental amounts avoids the pain of paying or a sudden liquidity loss.","Cognitive Load Reduction: complex recurring-deposit forms became a frictionless 2-step activation flow."]],
+["Design process: from hypothesis to layout",["Information architecture: the round-up feature was integrated contextually into the main dashboard, without competing with critical data like total portfolio balance.","Wireframe exploration: abstract icons vs. illustrative elements were tested at wireframe stage to validate intent and hierarchy before high-fidelity UI."]],
+["Visual system, UI & brand identity",["Glassmorphism: subtle translucent layering for depth and a refined tech aesthetic.","Dark mode & color semantics: accents and green feedback are reserved for key interactions and positive savings balances, to prevent visual fatigue.","Typography: the brand typeface (Geist) anchors a consistent hierarchy that keeps numerical data legible and precise."]],
+["End-to-end user flow & user control",["The journey starts with a contextual promo card on the main dashboard, moves through a streamlined onboarding, and ends with confirmation feedback and an updated dashboard showing accumulated savings in real time.","Users can pause, adjust or manage their micro-savings rules at any time, aligned with Nielsen’s visibility of system status."]]],
+me:["Behavioral design","Round-up savings UX","Wireframe testing","Information architecture","Interaction design","Dark UI","Metrics definition"],tk:[["Business-driven design","Designing for fintech balances premium aesthetics with rigorous business metrics. Design impact lives in how well it influences user behavior and financial outcomes."],["Efficient prototyping","Structured design systems and rapid iteration let teams move from abstract hypotheses to validated user flows quickly."],["Transparency & control","When automating user finances, absolute transparency and control (edit, pause, view breakdowns) is essential to build long-term trust."]]},
+{id:"clip",n:"Clip",s:"Clip",t:"Holistic Design",u:"B2C / B2B | DS | Redesign",r:"Design Manager",c:"Native app, hardware experience & fintech ecosystem",k:"Software payments, Loans, New concepts, Back office, SaaS, B2B, B2C",f:"Internal teams and Clip's merchants across native apps, web dashboards and POS",wd:["Holistic Design System","DS Governance","Design Ops","Cross-platform UX","Team management","Stakeholder POCs","Figma training"],os:[["The problem","Clip's products (native apps, web dashboards, landing pages and POS hardware) had no shared design language, so teams rebuilt components and flows from scratch, slowing delivery and creating inconsistency across the ecosystem."],["The solution","We built a Design System adaptable to all company technologies, with inclusive documentation so non-designers could adopt it, and governed it through quarterly UX, UI and interaction improvements. Its impact extended to every other Clip product: native apps, web dashboards, landing pages and POS hardware."]],
+m:"Crafting the best experience across Clip’s whole product environment: the native app (Android/iOS), web products like dashboards, and landing pages / e-commerce growth. I managed the strategy for the design system and the technologies where it was implemented, coordinating Design Ops with quarterly UX process, UI and interaction improvements.",
+im:["hero-preview.png","ds-tokens.png","loan-flow.png"],
+sc:[["Leading in pandemic times",["My first 100% remote job as a manager. I adapted management techniques inspired by “The Making of a Manager” to motivate the team, raise productivity and build trust remotely.","I mentored product designers to build a Design System adaptable to all company technologies, and ran Figma training so the DS became a daily-use product across Design, Dev, PM, QA and Branding.","A remote components inventory tracked progress, added missing components and categories, and formed an unofficial DS core team."]],
+["Documentation for non-designers",["Inclusive documentation beyond standard design specs, so non-designers could understand and adopt the Design System.","Cross-functional questions (e.g. component readiness across iOS, Android and Web) were answered directly in the library documentation."]],
+["Hands-on management & POCs",["Proof-of-concept designs for C-level stakeholders covering Financial Inclusion, Personal Loans and Business Loans (“Get $250,000 for your business with Clip”).","I balanced user experience with technical constraints to guide architectural decisions."]]],
+me:["Design System governance","Non-designer documentation","UX Gantts for DS","Multi-tech DS","Atomic Design","Workshops / Design Sprints","Deep interviews","Remote management","Contextual research"],
+w:["DS adopted across Design, Dev, PM, QA and Branding","Remote team aligned on one shared library"],tk:[["Cross-platform cohesion","Scaling design across native apps, web dashboards and POS hardware requires a versatile, tech-agnostic design system."],["Inclusive governance & adoption","Clear documentation for designers and non-designers turns a toolkit into an active, company-wide product."],["Strategic stakeholder alignment","Moving fast from abstract ideas to validated concepts enables effective C-level alignment."]]},
+{id:"bedu",n:"BEDU",s:"BEDU",t:"DS and Revamp",u:"Accessibility - A/B Test",r:"Lead Designer",c:"EdTech platform & design system management",k:"Design System, E-commerce, Back office, Blended education, B2C",f:"Students and prospects of BEDU's blended programs and e-commerce",wd:["Design System","Revamp & E-commerce","Team leadership (6 designers)","UX research","Accessibility (AA)","A/B testing"],os:[["The problem","BEDU's product was fragmented, lacked a robust digital brand and showed inconsistent UI across its products, creating friction for users."],["The solution","We built a complete Design System and rebuilt the site from scratch in 3 months, using continuous delivery, guerrilla testing and A/B tests of light and dark versions to shape the layout."]],
+m:"One of my most recent projects and the one I hold most dear: I was involved in the entire operation and led the design area with 6 designers, facing many challenges, especially understanding and reasoning about education in a Blended format, which was as unknown to me as the world of technology education in general.",
+mt:[["Time on site","1 min","6-7 min"],["Conversion (guided + organic funnel)","3%","87%"],["Design speed","2.5x"]],
+im:["team-workshop.png","ds-teamwork.png","current-state.png","uap-team.png","new-bedu-site.png"],
+sc:[["Team and business context",["Hired as Lead Designer, I took over 2 UX/UI designers and 1 junior UI designer, with the goal of restoring UX/UI consistency.","Team scaling: grew the team to 6 designers covering UX/UI research, UX/UI enhancements and a dedicated UI design system to strengthen UI consistency.","Business goals: create a complete Design System and a new E-commerce covering all BEDU products, ensuring team agility, improving deliverable quality and optimizing the interaction between development, marketing and design teams."]],
+["Initial insights",["Frustration with inconsistent UI: benchmarks, analytics and wireframing showed that fragmented products created friction for users.","Blended education was unknown to me: adapting to and reasoning about education in a Blended format was a major learning curve.","Scalability issues: the lack of a structured digital brand manual and the fragmented components called for immediate mockups and an accessibility grid."]],
+["Methods used & the collaborative journey",["The BEDU collaborative redesign journey: Design Thinking Workshop → Interface Inventory → Progress Roadmap.","UX methods: direct/indirect benchmarks, Google Analytics, interviews, information architecture, metrics follow-up, interaction levels, collaborative wireframing, user flows, user testing, guerrilla testing and documentation.","UI methods: research, mockups, accessibility grid, class validation tests with the team, and a design plan with fluid multimedia."]],
+["Validation and results",["Continuous delivery, guerrilla testing and work with business analysts moved the site away from an unstructured WordPress/Webflow setup.","Data-driven design: Google Analytics and CrazyEgg tracked quantitative and qualitative data.","Reader vs. visual users: A/B tests of dark and light versions balanced the needs of users who read every detail and those who scan quickly. The light version won the initial tests, with a switchable dark mode planned for the future."]]],
+me:["Direct / indirect benchmarks","Google Analytics","CrazyEgg","Interviews","Information architecture","Metrics follow-up","Interaction levels","Collaborative wireframing","User flows","User testing","Guerrilla testing","Documentation","UI research","Rich mockups","Accessibility grid","Class validation tests","Design plan"],
+tk:[["Reader & visual users","Layouts must dynamically balance deep information seekers and fast visual scanners."],["Different user patterns","Moving beyond a single happy path by designing explicit primary and secondary paths for varied user behaviors."],["Accessibility considerations","Accessibility components are a mandatory part of the design framework, given the diverse demographics of our users."]],
+w:["A new way to sell online","Better sales through customer trust","New Design System framework","Homologated language","Best design practices","AA accessibility compliance"]},
+{id:"sendengo",n:"Sendengo",s:"Sendengo",t:"Design System",u:"Design System, onboarding and mobile redesign",r:"Product Designer",c:"B2B & B2C logistics, freight marketplace & Android redesign",k:"Logistics architecture, Freight operations, Mobile app redesign",f:"Freight shippers, carriers and internal operations teams across four products",wd:["Design System (Ant Design)","Product Design","UX research","Onboarding & Login redesign","Android app redesign","Information architecture"],os:[["The problem","The company ran on a rigid, traditional brand manual with no unified digital structure, so its four products looked and worked differently."],["The solution","We built a scalable Ant Design system that unified all four products, redesigned onboarding and Login/Sign Up, and optimized the Android app for logistics workflows."]],
+m:"One of the most challenging and complex projects in my career as a Product Designer, focused on transforming a traditional heavy cargo transportation brand into a robust and unified digital experience across four digital products.",
+mt:[["Digital products unified","4 Platforms"],["Brand digitization","100% Completed"],["Design system integration","Ant Design Framework"],["Core flow redesign","Onboarding & Login/Sign Up"]],
+im:["hero.png","Traditional-Company.png","WS-Workers.png","Journey-Sitemap.png","Solution-DS-Applied.png","Solution-DS.png"],
+sc:[["Problem & the need",["The challenge: the company operated with a rigid, traditional brand manual and lacked a unified digital structure, creating visual and operational fragmentation across its different products.","The need: it was essential to transform the brand into a scalable digital environment for four distinct products, requiring deep research, clear onboarding flows, and a standardized design system."]],
+["Initial insights",["Complexity of the logistics sector: initial contextual research revealed that every truck, route, and cargo process matters, requiring highly precise flows to avoid user friction.","Digital disconnect: existing workflows relied on manual processes and an inflexible brand that did not address the needs of a modern digital platform.","Scalability & standardization: the lack of a standardized visual language prevented the design and development teams from scaling products efficiently."]],
+["Methods used & the collaborative journey",["Discovery & understanding: immersive contextual research to quickly understand a large and complex business model.","UX methods used: contextual research, information architecture definition, sitemaps, user flows, feature ideation, and prototyping.","UI methods used: mockup testing, integration of Ant Design components, screen redesign for mobile applications (Android), and optimization of Onboarding and Login/Sign Up flows."]],
+["Solution & design decisions",["Robust design system with Ant Design: led and implemented a scalable design system using Ant Design to unify the interface across all digital products in the company.","Onboarding & authentication redesign: structured clean and accessible flows for Login/Sign Up screens and the welcome onboarding process, drastically improving the user’s first impression.","App optimization (Android): redesigned specific interfaces for mobile devices, adapting logistics complexity into intuitive and agile interactions."]],
+["Visual system & results",["Unified digital identity: successful transition from a traditional brand manual to a consistent digital visual system applied across four different products.","Standardization & efficiency: created a robust component library that streamlined communication between design and engineering.","Business impact: consolidated a digital platform built for growth, enhancing user interaction with heavy transport services."]]],
+me:["Contextual research","Information architecture","Sitemaps","User flows","Prototyping","Mockup testing","Ant Design","Design system"],w:["Unified visual identity across 4 products","Shared component library for design and engineering"],tk:[["Cultural & product transformation","Adapting a traditional business into a digital ecosystem requires not just redesigning screens, but structuring a design system and logical workflows from scratch."],["Scalable architecture","Utilizing frameworks like Ant Design was key to maintaining consistency across multiple platforms (Web and Android)."],["Design maturity","Represented one of the biggest professional challenges, consolidating advanced research methodologies, design system architecture, and complex product management."]]}
+];
+const FOCUS=["Behavioral Design","Holistic Design","B2C / B2B","Design Systems","Redesign & Revamp","Accessibility (AA)","A/B Testing","User Flows"];
+
+const ph=(src,alt,cls="")=>`<button type="button" class="zoom group block w-full overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur ${cls}" data-src="${src}" data-alt="${alt}" aria-label="Open image: ${alt}"><img src="${src}" alt="${alt}" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105"></button>`;
+const chips=l=>`<div class="mt-5 flex flex-wrap gap-2">${l.map(m=>`<span class="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm text-white/80 backdrop-blur">${m}</span>`).join("")}</div>`;
+
+const EMB={"sendengo/Traditional-Company.png":"assets/sendengo-traditional-company.webp","sendengo/WS-Workers.png":"assets/sendengo-ws-workers.webp","sendengo/Journey-Sitemap.png":"assets/sendengo-journey-sitemap.webp","sendengo/Solution-DS-Applied.png":"assets/sendengo-solution-ds-applied.webp","sendengo/Solution-DS.png":"assets/sendengo-solution-ds.webp","bedu/ds-teamwork.png":"assets/bedu-ds-teamwork.webp","bedu/current-state.png":"assets/bedu-current-state.webp","bedu/uap-team.png":"assets/bedu-uap-team.webp","bedu/new-bedu-site.png":"assets/bedu-new-bedu-site.webp","corvus/strategy.png":"assets/corvus-strategy.webp","corvus/dashboard.png":"assets/corvus-dashboard.webp","corvus/visual-system.png":"assets/corvus-visual-system.webp","corvus/user-flow.png":"assets/corvus-user-flow.webp","clip/ds-tokens.png":"assets/clip-ds-tokens.webp","clip/loan-flow.png":"assets/clip-loan-flow.webp","bedu/team-workshop.png":"assets/bedu-team-workshop.webp"};const isEmb=s=>!!s&&(s.startsWith("data:")||s.startsWith("assets/"));
+const LK={arrow:`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/><path d="m12 16 4-4-4-4"/></svg>`,layers:`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>`};
+const LINKS=[["High fidelity mockup","https://www.figma.com/design/RRePX90uGkv5tSFB3ukoHd/Corvus---High-Mockups?node-id=1-240&t=8iKXNIq1m5U3doQm-4","arrow"],["See Prototype","https://www.figma.com/proto/5nBFIXc6FVCE5wR95NDrUe/Gustavo-Colorado---Test---Raven?node-id=2035-885&t=RxoSa3xHSNaPxzWs-1&scaling=scale-down&content-scaling=fixed&page-id=2030%3A423&starting-point-node-id=2035%3A885","layers"]];
+const FLOW="assets/flow.webp";
+const UC=[["Real-time status","After activation, the banner becomes a control module that shows the savings accumulated so far, giving immediate feedback."],["Manage in one tap","A “Gestionar” action reopens the configuration bottom sheet to adjust the destination account and the 1x / 2x multiplier."],["Reversible by design","A clear note reminds users they can turn the feature off at any moment, lowering the perceived risk of automation."]];
+const FULLFLOW="assets/fullflow.webp";
+const UCCHIP=["Status Quo Bias & Default Effect","Mitigated Loss Aversion","Cognitive Load Reduction"];
+const UCIMG=["assets/ucimg-1.webp", "assets/ucimg-2.webp", "assets/ucimg-3.webp"];
+function subtopic(c,lead){
+  return `<div class="mx-auto mt-20 max-w-3xl text-center"><h3 class="text-xl font-bold md:text-2xl">Visibility of system status &amp; user control</h3><p class="mt-4 leading-relaxed text-white/70">${lead} Once activated, the experience transitions into an updated dashboard view that displays real-time accumulated savings, reinforcing the value of the automated habit. To maintain long-term trust and user autonomy, the reconfigured interface provides full control at all times, allowing users to easily pause, adjust, or manage their micro-savings rules whenever needed.</p></div><div class="mt-10 grid gap-4 text-center sm:grid-cols-3">${UC.map(([t,d],j)=>`<div class="rounded-3xl border border-white/10 bg-white/5 p-6 text-left backdrop-blur"><h4 class="font-semibold text-white">${t}</h4><p class="mt-2 text-sm leading-relaxed text-white/70">${d}</p><span class="mt-4 inline-flex rounded-full border border-[#9B8CFF]/40 bg-[#542FF5]/20 px-3 py-1 text-xs font-semibold text-[#9B8CFF]">${UCCHIP[j]}</span><div class="mt-5"><button type="button" class="zoom block w-full overflow-hidden rounded-3xl border border-white/10 bg-white/5" data-src="${UCIMG[j]}" data-alt="${t}" aria-label="Open image: ${t}"><img src="${UCIMG[j]}" alt="${t}" loading="lazy" class="h-full w-full object-cover"></button></div></div>`).join("")}</div><div class="mt-10"><h4 class="mb-5 font-semibold text-[#9B8CFF]">Complete Flow Automated Micro Savings</h4>${ph(FULLFLOW,c.n+": full flow","nofr")}</div>`;
+}
+function centered(c,h,l,src){
+  return `<div class="rv mt-20 text-center"><div class="mx-auto max-w-3xl"><h2 class="text-2xl font-bold md:text-3xl">${h}</h2><div class="mt-5 space-y-4 leading-relaxed text-white/70">${l.slice(0,1).map(t=>`<p>${t}</p>`).join("")}</div></div><div class="mt-10 w-full">${src?ph(src,c.n+": "+h,"nofr w-full"):""}<div class="mt-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-2">${LINKS.map(([t,u,ic])=>`<a href="${u}" target="_blank" rel="noreferrer" class="inline-flex min-h-[44px] items-center gap-2 font-bold text-[#9B8CFF] underline underline-offset-4 transition-colors duration-300 hover:text-white">${t}${LK[ic]}</a>`).join("")}</div></div>${subtopic(c,l[1])}</div>`;
+}
+const CLIPFIG="assets/clipfig.webp";
+const CLIPRESUMEN="assets/clipresumen.webp";
+function clipResumen(){
+  return `<figure class="rv mx-auto mt-12 max-w-5xl text-center">${ph(CLIPRESUMEN,"Clip product scope overview","nofr")}</figure>`;
+}
+function clipFig(){
+  return `<figure class="rv mx-auto mt-20 mb-20 w-[96%] text-center"><div class="mb-3 text-left"><span class="inline-flex rounded-full border border-[#9B8CFF]/40 bg-[#542FF5]/20 px-3 py-1 text-xs font-semibold text-[#9B8CFF]">90% of reported incidents came from people using the Design System</span></div><h3 class="mb-5 text-left text-xl font-bold md:text-2xl">Beta feature toggle in the Design System</h3>${ph(CLIPFIG,"Design System component with a beta feature toggle","nofr")}<figcaption class="mx-auto mt-4 w-[96%] text-sm leading-relaxed text-white/50">This isn’t a simple button, the challenge here was when this type of solution has to be used in any design flow or proposal, also in documentation side we need to answer questions like, Is it ready to use in iOS? Is it ready on Development side? for which technology? trying to solve common questions when any team try to start using a component from a component library.</figcaption></figure>`;
+}
+function beduCentered(c,h,l,src){
+  return `<div class="rv mt-20"><div class="mx-auto max-w-3xl text-center"><h2 class="text-2xl font-bold md:text-3xl">${h}</h2><div class="mt-5 space-y-4 leading-relaxed text-white/70">${l.map(t=>`<p>${t}</p>`).join("")}</div></div>${src?`<div class="mx-auto mt-10 max-w-5xl">${ph(src,c.n+": "+h,"nofr")}</div>`:""}</div>`;
+}
+function dtProcess(){
+  const ic=d=>`<svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const DT=[["01","Empathize",ic('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'),"Diagnosed the drop in activation and retention and traced it to manual savings."],["02","Define",ic('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>'),"Set clear targets: 65% activation, 75% retention and $150 in monthly savings."],["03","Ideate",ic('<path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/>'),"Chose Round-up Micro-Savings and placed it in the main dashboard."],["04","Prototype",ic('<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>'),"Validated intent in wireframes, then built a two-step, high-fidelity flow."],["05","Test",ic('<circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>'),"Kept pause and adjust controls, so users stay in charge of automated saving."]];
+  const css=`<style>
+  @keyframes dtIn{from{opacity:0;transform:translateY(32px) scale(.96)}to{opacity:1;transform:none}}
+  @keyframes dtFill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes dtPop{from{transform:scale(.5);background:rgba(84,47,245,.12)}to{transform:none;background:rgba(84,47,245,.35)}}
+  .dt-step{opacity:0}
+  .dt-bar{transform:scaleX(0);transform-origin:left center}
+  .rv.in .dt-step{animation:dtIn .8s cubic-bezier(.22,1,.36,1) both}
+  .rv.in .dt-ic{animation:dtPop .6s ease both}
+  .rv.in .dt-bar{animation:dtFill 5s linear forwards}
+  @media (prefers-reduced-motion:reduce){.dt-step{opacity:1}.dt-bar{transform:none}.rv.in .dt-step,.rv.in .dt-ic,.rv.in .dt-bar{animation:none}}
+  </style>`;
+  return `${css}<div class="rv mt-20"><h2 class="text-2xl font-bold md:text-3xl">Design Thinking process</h2><div class="mt-12 grid grid-cols-1 gap-4 md:grid-cols-5">${DT.map(([n,t,i,d],k)=>`<div class="dt-step flex flex-col items-center rounded-3xl border border-white/10 bg-white/5 p-6 text-center backdrop-blur" style="animation-delay:${k}s"><span class="dt-ic grid h-14 w-14 place-items-center rounded-full text-[#9B8CFF]" style="animation-delay:${k}s">${i}</span><span class="mt-4 font-mono text-[11px] uppercase tracking-widest text-white/40">${n}</span><h3 class="mt-1 font-semibold">${t}</h3><p class="mt-3 text-sm leading-relaxed text-white/60">${d}</p></div>`).join("")}</div><div class="mt-8 h-[3px] overflow-hidden rounded-full bg-white/10"><div class="dt-bar h-full rounded-full" style="background:linear-gradient(90deg,#1F76FF,#542FF5,#9B8CFF)"></div></div></div>`;
+}
+function detail(c){
+  const im=i=>c.im[i]&&(EMB[c.id+"/"+c.im[i]]||`/assets/${c.id}/${c.im[i]}`), nx=C[(C.indexOf(c)+1)%C.length];
+  return `<div class="sticky top-0 z-10 border-b border-white/10 bg-[#050d33]/60 backdrop-blur-xl"><div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4"><button data-act="close" class="mag rounded-full border border-white/20 px-6 py-3 text-sm font-semibold transition-colors hover:border-[#9B8CFF]">← Back to index</button><span class="hidden text-sm text-white/50 sm:block">${c.r}</span></div></div>
+  <article class="mx-auto max-w-6xl px-5 pb-24 pt-14">
+    <div class="mx-auto max-w-4xl text-center"><p class="text-sm text-white/50">${c.k}</p><h1 class="mt-3 text-5xl font-extrabold leading-[1.02] tracking-tight md:text-7xl">${c.n}</h1>
+    <p class="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/60">${c.c}</p><div class="mx-auto mt-10 max-w-3xl text-center"><p class="leading-relaxed text-white/70">${c.m}</p></div>
+    <div class="mx-auto mt-10 max-w-4xl overflow-hidden rounded-3xl border border-white/10 bg-white/5 text-left backdrop-blur"><div class="grid md:grid-cols-2"><div class="p-6 md:p-8"><p class="text-sm text-white/50">Role</p><p class="mt-2 text-lg text-white/85">Lead Product Designer</p></div><div class="border-t border-white/10 p-6 md:border-l md:border-t-0 md:p-8"><p class="text-sm text-white/50">For</p><p class="mt-2 text-lg text-white/85">${c.f||"Consectetur adipiscing elit"}</p></div></div><div class="border-t border-white/10 p-6 md:p-8"><p class="text-sm text-white/50">What I did</p><div class="mt-3 flex flex-wrap gap-2">${(c.wd||["Lorem ipsum","Dolor sit","Amet elit","Sed do","Tempor"]).map(w=>`<span class="rounded-full bg-white/10 px-4 py-1.5 text-sm text-white/80">${w}</span>`).join("")}</div></div></div></div>
+    ${c.os?`<div class="rv mt-20"><div class="mt-10 grid items-stretch gap-6 md:grid-cols-2"><div class="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur"><h3 class="text-xl font-semibold text-white/90">${c.os[0][0]}</h3><p class="mt-4 leading-relaxed text-white/55">${c.os[0][1]}</p></div><div class="rounded-2xl border border-[#9B8CFF]/25 bg-[#542FF5]/10 p-8"><h3 class="text-xl font-semibold text-white">${c.os[1][0]}</h3><p class="mt-4 leading-relaxed text-white/70">${c.os[1][1]}</p></div></div>${c.mt?`<div class="rv ${c.os?"mt-6":"mt-12"} grid ${c.os?"gap-6":"gap-4"} ${c.mt.length>3?"sm:grid-cols-2 lg:grid-cols-4":"sm:grid-cols-3"}">${c.mt.map(([l,a,b])=>`<div class="rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur"><p class="text-sm text-white/50">${l}</p><p class="mt-2 ${c.mt.length>3?"text-2xl":"text-3xl"} font-bold">${b?`<span class="text-white/40">${a}</span> <span class="text-[#9B8CFF]">→ ${b}</span>`:`<span class="text-[#9B8CFF]">${a}</span>`}</p></div>`).join("")}</div>${c.id==="corvus"?`<p class="mt-4 text-center text-sm text-white/50">Measured across 8 weeks with power users, comparing active cohorts before and after enabling round-up savings.</p>`:""}`:""}</div>`:""}
+    ${c.id==="corvus"?dtProcess():""}
+    ${c.sc.map(([h,l],i)=>c.id==="corvus"&&i===3?centered(c,h,l,im(i+1)):c.id==="bedu"&&i===3?beduCentered(c,h,l,im(i+1)):c.id==="sendengo"&&i===3?beduCentered(c,h,l,im(i+1)):`<div class="rv mt-20 grid items-center gap-8 ${im(i+1)?"lg:grid-cols-2":""}"><div class="${i%2?"lg:order-2":""}"><h2 class="text-2xl font-bold md:text-3xl">${h}</h2><ul class="mt-5 space-y-4">${l.map(t=>`<li class="flex gap-3 leading-relaxed text-white/70"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#9B8CFF]"></span>${t}</li>`).join("")}</ul></div>${im(i+1)?ph(im(i+1),c.n+": "+h,isEmb(im(i+1))?(c.id==="clip"&&i===1?"nofr nofr96":c.id==="bedu"||c.id==="sendengo"?"nofr":i===1||i===2?"nofr nofr80":"nofr"):"aspect-[4/3]"):""}</div>`).map((x,i)=>x+(c.id==="clip"&&i===1?clipFig():"")+(c.id==="clip"&&i===2?clipResumen():"")).join("")}
+    ${c.me?`<div class="rv mt-20"><h2 class="text-2xl font-bold">Methods used</h2>${chips(c.me)}</div>`:""}
+    ${c.w?`<div class="rv mt-20"><h2 class="text-2xl font-bold">Wins for the team</h2>${chips(c.w)}</div>`:""}
+    ${c.tk?`<div class="rv mt-20"><h2 class="text-2xl font-bold">Key takeaways & product insights</h2><div class="mt-6 grid gap-4 md:grid-cols-3">${c.tk.map(([t,d])=>`<div class="rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur"><h3 class="font-semibold text-[#9B8CFF]">${t}</h3><p class="mt-2 text-sm leading-relaxed text-white/70">${d}</p></div>`).join("")}</div></div>`:""}
+    <div class="mt-24 text-center"><p class="text-sm text-white/50">Next case study</p><button data-open="${nx.id}" class="mag mt-4 rounded-full bg-[#542FF5] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-[#050d33]">${nx.n}</button></div>
+  </article>`;
+}
+
+const GROUPS=[["Product & Strategy",["Product Strategy & Discovery","B2B & B2C Products","AI-Driven Experiences","Holistic Product Design"]],["UX & Craft",["UX/UI Design & Interaction","Interactive Prototyping","Information Architecture","User Flows & Wireframing"]],["Systems & Quality",["Design Systems Architecture","Accessibility Standards (WCAG AA)","Product Redesign & Revamps","Quality Visual Assurance"]],["Research & Behavior",["User Research & Testing","Behavioral Design & Economics","A/B Testing & Data Insights","Workshop Facilitation"]]];
+$("#focus").innerHTML=GROUPS.map(([h,l],i)=>`<div class="border-t border-white/15 pt-4"><p class="font-mono text-[11px] uppercase tracking-widest text-[#9B8CFF]">0${i+1} · ${h}</p><ul class="mt-4 space-y-2">${l.map(t=>`<li class="text-base font-semibold tracking-normal text-white/80 transition-colors hover:text-[#9B8CFF]">${t}</li>`).join("")}</ul></div>`).join("");
+/* Hero portrait: intro + cursor parallax */
+$("#pImg").src="assets/portrait.webp";
+(()=>{
+  if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  gsap.from("#pDisc",{scale:0,duration:1.2,ease:"expo.out"});
+  gsap.from("#pRing",{scale:.6,opacity:0,duration:1.4,delay:.2,ease:"expo.out"});
+  gsap.from("#pPhoto",{y:60,opacity:0,duration:1.2,delay:.15,ease:"expo.out"});
+  
+  
+  
+  const q=(id,k)=>[gsap.quickTo(id,"x",{duration:.8,ease:"power3"}),gsap.quickTo(id,"y",{duration:.8,ease:"power3"}),k];
+  const L=[q("#pPhoto",10),q("#pDisc",-18),q("#pRing",-28),q("#pS1",-18)],zone=$("#top>section");
+  zone.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;const r=zone.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;L.forEach(([x,y,k])=>{x(px*k);y(py*k*.7)})});
+  zone.addEventListener("pointerleave",()=>L.forEach(([x,y])=>{x(0);y(0)}));
+})();
+
+/* Hero skill radar (decorative, no labels) */
+(()=>{
+  const N=9,R=46,C=50,ns="http://www.w3.org/2000/svg",g=$("#rGrid"),area=$("#rArea"),dots=$("#rDots");if(!g)return;
+  const P=(r,i)=>[C+r*Math.cos(-Math.PI/2+i*2*Math.PI/N),C+r*Math.sin(-Math.PI/2+i*2*Math.PI/N)];
+  const pts=r=>Array.from({length:N},(_,i)=>P(r,i).map(n=>n.toFixed(2)).join(",")).join(" ");
+  for(let k=1;k<=5;k++)g.insertAdjacentHTML("beforeend",`<polygon points="${pts(R*k/5)}"/>`);
+  for(let i=0;i<N;i++){const[x,y]=P(R,i);g.insertAdjacentHTML("beforeend",`<line x1="${C}" y1="${C}" x2="${x.toFixed(2)}" y2="${y.toFixed(2)}"/>`)}
+  const v=[4.8,4.7,4.1,3.2,3.6,3,2.6,3.4,4.4],ds=v.map(()=>{const c=document.createElementNS(ns,"circle");c.setAttribute("r","1.1");dots.appendChild(c);return c});
+  const draw=()=>{area.setAttribute("points",v.map((r,i)=>P(R*r/5,i).map(n=>n.toFixed(2)).join(",")).join(" "));v.forEach((r,i)=>{const[x,y]=P(R*r/5,i);ds[i].setAttribute("cx",x.toFixed(2));ds[i].setAttribute("cy",y.toFixed(2))})};
+  draw();
+  if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  const p={t:0};let a=v.slice(),b;
+  const go=()=>{b=a.map(x=>Math.min(4.9,Math.max(1.8,x+(Math.random()-.5)*2.4)));p.t=0;gsap.to(p,{t:1,duration:11,ease:"sine.inOut",onUpdate(){v.forEach((_,i)=>v[i]=a[i]+(b[i]-a[i])*p.t);draw()},onComplete(){a=b;go()}})};
+  go();
+
+})();
+
+/* Hero headline: rotating word */
+(()=>{
+  const W=["Hands On","Team Player","Data Driven","IA Driven","Prototyping"],el=$("#rot");let i=0;
+  if(!el||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  setInterval(()=>gsap.to(el,{yPercent:-45,opacity:0,duration:.35,ease:"power2.in",onComplete:()=>{i=(i+1)%W.length;el.textContent=W[i];gsap.fromTo(el,{yPercent:45,opacity:0},{yPercent:0,opacity:1,duration:.55,ease:"expo.out"})}}),2600);
+})();
+
+/* Missing images become labelled placeholders */
+document.addEventListener("error",e=>{const i=e.target;if(i.tagName!=="IMG")return;const d=document.createElement("div");d.className="grid h-full min-h-[200px] w-full place-items-center p-4 text-center text-sm text-white/50";d.innerHTML=`<span><b class="text-white/80">${i.alt}</b><br><code class="text-xs text-[#9B8CFF]">${i.getAttribute("src")}</code></span>`;i.replaceWith(d)},true);
+
+/* Scroll reveals */
+const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&(x.target.classList.add("in"),io.unobserve(x.target))),{rootMargin:"0px 0px -60px"});
+const watch=r=>r.querySelectorAll(".rv").forEach(n=>io.observe(n));
+
+/* Case detail + lightbox */
+const ov=$("#ov"),lb=$("#lb");
+const COVER={"corvus": "assets/corvus.webp", "clip": "assets/clip.svg", "bedu": "assets/bedu.svg", "sendengo": "assets/sendengo.webp"};
+const LOGOW={corvus:92,clip:34,bedu:53,sendengo:57};
+$("#cards").innerHTML=C.map(c=>`<button type="button" data-open="${c.id}" aria-label="Open ${c.n} case study" class="tilt group grid h-full overflow-hidden rounded-[2rem] border border-white/10 bg-white/[.06] text-left backdrop-blur-xl transition-colors hover:border-[#9B8CFF]/60 sm:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]"><div class="flex aspect-[4/3] items-center justify-center overflow-hidden bg-white/5 sm:aspect-auto sm:min-h-[220px]"><img src="${COVER[c.id]}" alt="${c.n}" style="width:${LOGOW[c.id]}%" class="h-auto max-w-none object-contain transition duration-500 group-hover:scale-105"></div><div class="flex flex-col justify-center p-6 sm:p-8"><h3 class="text-lg font-semibold">${c.s}</h3><p class="mt-2 text-sm text-white/60">${c.t}</p><p class="mt-3 text-xs text-white/40">${c.u}</p></div></button>`).join("");
+const openCase=(id,fromHash)=>{ov.innerHTML=detail(C.find(c=>c.id===id));ov.scrollTop=0;ov.classList.add("open");document.body.style.overflow="hidden";watch(ov);if(!fromHash&&location.hash!=="#"+id)history.pushState(null,"","#"+id)};
+const closeCase=fromHash=>{ov.classList.remove("open");document.body.style.overflow="";if(!fromHash&&C.some(c=>location.hash==="#"+c.id))history.replaceState(null,"",location.pathname+location.search)};
+const syncHash=()=>{const id=location.hash.slice(1);C.some(c=>c.id===id)?openCase(id,true):closeCase(true)};
+addEventListener("hashchange",syncHash);
+syncHash();
+document.addEventListener("click",e=>{
+  const a=e.target.closest("[data-open],[data-act],.zoom");if(!a)return;
+  if(a.dataset.open)openCase(a.dataset.open);
+  else if(a.dataset.act==="close")closeCase();
+  else if(a.querySelector("img")){const i=$("img",lb);i.src=a.dataset.src;i.alt=a.dataset.alt;lb.classList.add("open")}
+});
+lb.addEventListener("click",()=>lb.classList.remove("open"));
+
+/* AI projects section */
+(()=>{
+  const AI=[{
+    id:"ai-equipos-hidraulicos",chip:"AI · 3D · AR",n:"Equipos Hidráulicos: 3D & AR Catalog",
+    line:"A hydraulic equipment catalog where one 3D model becomes video, detail shots, an interactive viewer and augmented reality on mobile.",
+    tools:["Stitch","Figma Make","WebAR"],cover:"ai/eh-cover.mp4",url:"https://equiposhidraulicos.mx"
+  },{
+    id:"ai-lumen-design-system",chip:"AI · Design System",n:"Lumen Design System",
+    line:"An admin design system built with AI across the whole process, from planning to a documented, accessible product on GitHub. It is also a visual and interaction upgrade.",
+    tools:["Design Sprint","GitHub"],cover:"",coverHtml:`<div class="relative flex h-full w-full flex-col items-center justify-center gap-5" style="background:radial-gradient(circle at 50% 40%,#1F76FF55,#542FF533 45%,#050d33 85%)"><style>.lx-orb{transform-box:view-box;transform-origin:160px 160px;animation:lxorb 9s linear infinite}.lx-ring{stroke-dasharray:660;animation:lxring 9s linear infinite}.lx-spark{transform-box:view-box;transform-origin:253.3px 66.7px;animation:lxspark 9s linear infinite}@keyframes lxorb{0%,2%{transform:scale(0)}12%,84%{transform:scale(1)}92%,100%{transform:scale(0)}}@keyframes lxring{0%,10%{stroke-dashoffset:660}28%,84%{stroke-dashoffset:0}92%,100%{stroke-dashoffset:660}}@keyframes lxspark{0%,27%{transform:scale(0)}32%,84%{transform:scale(1)}92%,100%{transform:scale(0)}}.lx-cur{position:absolute;left:var(--x);top:var(--y);animation:lxcur 9s ease-out infinite}.lx-float{animation:lxwander 7s ease-in-out infinite}@keyframes lxwander{0%,100%{transform:translate(0,0)}33%{transform:translate(var(--ax),var(--ay))}66%{transform:translate(var(--bx),var(--by))}}@keyframes lxcur{0%,31%{opacity:0;transform:translate(var(--fx),var(--fy))}39%,84%{opacity:1;transform:none}92%,100%{opacity:0;transform:translate(var(--fx),var(--fy))}}@keyframes lxfloat{50%{transform:translate(3px,-5px)}}@media (prefers-reduced-motion:reduce){.lx-orb,.lx-spark,.lx-ring,.lx-cur,.lx-float{animation:none!important}.lx-ring{stroke-dashoffset:0}.lx-cur{opacity:1}}</style><svg width="120" height="120" viewBox="0 0 320 320" fill="none" aria-hidden="true"><defs><radialGradient id="lumen-orb" cx="132" cy="124" r="118" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFD54A"/><stop offset="0.38" stop-color="#86EA63"/><stop offset="0.72" stop-color="#AAC2FE"/><stop offset="1" stop-color="#0853B6"/></radialGradient><linearGradient id="lumen-ring" x1="30" y1="290" x2="290" y2="30" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0853B6"/><stop offset="0.35" stop-color="#AAC2FE"/><stop offset="0.7" stop-color="#86EA63"/><stop offset="1" stop-color="#FFD54A"/></linearGradient></defs><circle class="lx-orb" cx="160" cy="160" r="84" fill="url(#lumen-orb)"/><path class="lx-ring" pathLength="660" d="M291.5 148.5A132 132 0 1 1 171.5 28.5" stroke="url(#lumen-ring)" stroke-width="22" stroke-linecap="round"/><circle class="lx-spark" cx="253.3" cy="66.7" r="16" fill="#FFD54A"/></svg><div class="lx-cur" aria-hidden="true" style="--x:14%;--y:24%;--d:2.8s;--fx:-40px;--fy:-20px"><div class="lx-float" style="--ax:46px;--ay:18px;--bx:-22px;--by:-30px"><svg width="18" height="20" viewBox="0 0 18 20" style="display:block"><path d="M1 1L1 16L5 12.5L8 19L10.5 18L7.5 11.5L13 11.5Z" fill="#1F76FF" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg><span style="display:inline-block;margin:2px 0 0 12px;padding:4px 8px;border-radius:6px;background:#1F76FF;color:#fff;font:600 12px/1 Montserrat,system-ui,sans-serif">IA</span></div></div><div class="lx-cur" aria-hidden="true" style="--x:70%;--y:18%;--d:3.1s;--fx:40px;--fy:-20px"><div class="lx-float" style="--ax:-38px;--ay:26px;--bx:-10px;--by:34px"><svg width="18" height="20" viewBox="0 0 18 20" style="display:block"><path d="M1 1L1 16L5 12.5L8 19L10.5 18L7.5 11.5L13 11.5Z" fill="#542FF5" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg><span style="display:inline-block;margin:2px 0 0 12px;padding:4px 8px;border-radius:6px;background:#542FF5;color:#fff;font:600 12px/1 Montserrat,system-ui,sans-serif">Me</span></div></div><div class="lx-cur" aria-hidden="true" style="--x:64%;--y:72%;--d:3.4s;--fx:30px;--fy:40px"><div class="lx-float" style="--ax:-30px;--ay:-24px;--bx:36px;--by:-12px"><svg width="18" height="20" viewBox="0 0 18 20" style="display:block"><path d="M1 1L1 16L5 12.5L8 19L10.5 18L7.5 11.5L13 11.5Z" fill="#86EA63" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg><span style="display:inline-block;margin:2px 0 0 12px;padding:4px 8px;border-radius:6px;background:#86EA63;color:#050d33;font:600 12px/1 Montserrat,system-ui,sans-serif">Skill</span></div></div><p class="text-3xl font-bold text-white">Lumen + IA</p></div>`,url:"https://lumen-design-system-beta.vercel.app/",render:a=>lumen(a),init:r=>{initBA(r);initScan(r)}
+  }];
+  const grid=$("#ai-cards");if(!grid)return;
+  const ZB=(src,alt,cls="")=>`<button type="button" class="zoom group block w-full overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur ${cls}" data-src="${src}" data-alt="${alt}" aria-label="Open image: ${alt}"><img src="${src}" alt="${alt}" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105"></button>`;
+  const card=a=>`<button type="button" data-ai="${a.id}" class="group overflow-hidden rounded-3xl border border-white/10 bg-white/5 text-left backdrop-blur transition hover:border-[#9B8CFF]/60"><div class="aspect-[16/10] overflow-hidden bg-black/20">${a.coverHtml?a.coverHtml:a.cover?(a.cover.endsWith(".mp4")?`<video src="${a.cover}" poster="ai/eh-cover-poster.jpg" muted loop autoplay playsinline preload="metadata" aria-label="${a.n}" class="h-full w-full object-cover object-center transition duration-700 group-hover:scale-105"></video>`:`<img src="${a.cover}" alt="${a.n}" loading="lazy" class="h-full w-full object-cover object-top transition duration-700 group-hover:scale-105">`):`<div class="flex h-full w-full items-center justify-center text-xs text-white/40" style="background:linear-gradient(135deg,#1F76FF33,#542FF533,#9B8CFF22)">Cover image coming soon</div>`}</div><div class="p-5"><span class="inline-flex rounded-full border border-[#9B8CFF]/40 bg-[#542FF5]/20 px-3 py-1 text-xs font-semibold text-[#9B8CFF]">${a.chip}</span><h3 class="mt-3 text-lg font-semibold">${a.n}</h3><p class="mt-2 text-sm leading-relaxed text-white/60">${a.line}</p><p class="mt-4 text-xs text-white/40">${a.tools.join(" · ")}</p></div></button>`;
+  const soon=`<div class="flex min-h-[260px] items-center justify-center rounded-3xl border border-dashed border-white/15 p-6 text-center text-sm text-white/40">Next AI project<br>coming soon</div>`;
+  grid.innerHTML=AI.map(card).join("")+soon;
+
+  const ov2=document.createElement("div");
+  ov2.style.cssText="position:fixed;inset:0;z-index:9000;overflow-y:auto;background:#050d33;display:none";
+  ov2.setAttribute("role","dialog");ov2.setAttribute("aria-modal","true");
+  document.body.appendChild(ov2);
+  const sec=(h,body)=>`<div class="mt-16"><h2 class="text-2xl font-bold md:text-3xl">${h}</h2>${body}</div>`;
+  const card3=(h,t)=>`<div class="rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur"><h3 class="font-semibold text-[#9B8CFF]">${h}</h3><p class="mt-2 text-sm leading-relaxed text-white/70">${t}</p></div>`;
+  const metric=(l,v,s="")=>`<div class="rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur"><p class="text-sm text-white/50">${l}</p><p class="mt-2 text-2xl font-bold md:text-3xl"><span class="text-[#9B8CFF]">${v}</span></p>${s?`<p class="mt-2 text-sm text-white/60">${s}</p>`:""}</div>`;
+  const detail=a=>{
+    if(a.render)return a.render(a);
+    const specs=[["5,000 kg","Capacity"],["6.0 m","Lift height"],["2.4 m","Turning radius"],["175 mm","Ground clearance"],["Steel","Structure"],["500 h","Service interval"]];
+    return `<div class="sticky top-0 z-10 border-b border-white/10 bg-[#050d33]/60 backdrop-blur-xl"><div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4"><button data-ai-close class="mag rounded-full border border-white/20 px-6 py-3 text-sm font-semibold transition-colors hover:border-[#9B8CFF]">← Back to index</button><span class="hidden text-sm text-white/50 sm:block">${a.chip}</span></div></div>
+<article class="mx-auto max-w-6xl px-5 pb-24 pt-12 text-white">
+<span class="inline-flex rounded-full border border-[#9B8CFF]/40 bg-[#542FF5]/20 px-3 py-1 text-xs font-semibold text-[#9B8CFF]">${a.chip}</span>
+<h1 class="mt-4 text-4xl font-bold md:text-6xl">${a.n}</h1>
+<p class="mt-5 max-w-3xl text-lg leading-relaxed text-white/70">${a.line}</p>
+<div class="mt-6 flex flex-wrap gap-2">${a.tools.map(t=>`<span class="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm text-white/80">${t}</span>`).join("")}</div>
+<div class="mt-8"><a href="${a.url}" target="_blank" rel="noopener" class="mag inline-block rounded-full bg-[#542FF5] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-[#050d33]">View finished project →</a></div>
+<div class="mt-10 overflow-hidden rounded-3xl border border-white/10 bg-white/5"><video src="ai/eh-hero.mp4" muted loop autoplay playsinline preload="metadata" class="block w-full" aria-label="Hero video of the 3D model"></video></div>
+${sec("Context",`<div class="mt-5 max-w-3xl space-y-4 leading-relaxed text-white/70"><p>A catalog of hydraulic handling equipment. The goal was to let people explore each machine well beyond a spec sheet, using a single 3D model as the source for everything they see, on desktop and on a phone.</p></div>`)}
+${sec("What I built",`<div class="mt-6 grid gap-4 md:grid-cols-4">${card3("Hero video","Motion from the 3D model leads each product page.")}${card3("Detail renders","High-quality shots of the control, lifting system and wheel.")}${card3("Interactive 3D viewer","Rotate and inspect the machine right in the page.")}${card3("AR on mobile","On a phone the experience becomes AR: place the model on any surface.")}</div>
+<div class="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">${specs.map(([v,l])=>`<div class="rounded-2xl border border-white/10 bg-white/5 p-4"><p class="text-xl font-bold">${v}</p><p class="mt-1 text-xs text-white/50">${l}</p></div>`).join("")}</div>
+<p class="mt-4 text-sm text-white/50">Each page closes with a WhatsApp quote CTA, so exploring leads straight to a conversation.</p>
+<div class="mt-8 grid gap-4 md:grid-cols-[1fr_200px]">${ZB("ai/eh-desktop.webp","Desktop product page")}${ZB("ai/eh-mobile.webp","Mobile product page")}</div>
+<div class="mt-4 grid gap-4 sm:grid-cols-3">${ZB("ai/eh-control.webp","Operation control detail render","aspect-video")}${ZB("ai/eh-elevacion.webp","Lifting system detail render","aspect-video")}${ZB("ai/eh-rueda.webp","Wheel and frame detail render","aspect-video")}</div>
+<div class="mt-4 flex aspect-video w-full flex-col items-center justify-center rounded-3xl border border-dashed border-[#9B8CFF]/50 bg-[#542FF5]/10 p-6 text-center" data-placeholder="ar-demo"><span class="rounded-full border border-[#9B8CFF]/40 px-3 py-1 text-xs font-semibold text-[#9B8CFF]">PLACEHOLDER</span><p class="mt-4 text-lg font-semibold">AR demo video</p><p class="mt-1 text-sm text-white/50">Placing the model on a real surface from a phone. Coming soon.</p></div>`)}
+${sec("How I used AI",`<div class="mt-6 grid gap-4 md:grid-cols-3">${card3("1 · Sketch with Stitch","I fed it the product information and my first layout and information architecture ideas to get fast visual directions.")}${card3("2 · Build in Figma Make","Final design and copy, plus the technical data of every machine loaded from CSVs I structured to match, with fallbacks where a value was missing or did not apply.")}${card3("3 · Decide","AI proposed, I chose. Structure, data rules and the final experience were my calls.")}</div>`)}
+${sec("What the AI got wrong and how I fixed it",`<div class="mt-6 grid gap-4 md:grid-cols-2">${card3("AR did not work","The AR solution the AI suggested failed or rendered badly on real devices. I researched references and built the AR implementation from scratch.")}${card3("Messy client data","Product data arrived incomplete and inconsistent. Instead of leaving placeholders, I structured the CSVs to match the layout and defined fallbacks for missing or non-applicable fields.")}</div><p class="mt-4 max-w-3xl text-sm leading-relaxed text-white/60">Lesson: AI is fast to a design, but AR on real devices and messy client data still needed human judgment.</p>`)}
+${sec("Key insights",`<div class="mt-6 grid gap-4 md:grid-cols-3">${card3("One asset, many experiences","A single 3D model fed the video, the renders, the viewer and the AR.")}${card3("The device sets the experience","Desktop explores; mobile places the machine in the real world.")}${card3("Show, then convert","The richer the view, the closer the visitor gets to asking for a quote.")}</div>`)}
+${sec("Results",`<div class="mt-6 grid gap-4 sm:grid-cols-3">${metric("Deliverable","Interactive digital catalog")}${metric("3D assets leveraged","100%+")}${metric("Launch","Record time with AI")}</div>`)}
+<div class="mt-16 flex flex-wrap gap-3"><a href="${a.url}" target="_blank" rel="noopener" class="mag rounded-full bg-[#542FF5] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-[#050d33]">View project →</a><button data-ai-close class="mag rounded-full border border-white/20 px-6 py-3 text-sm font-semibold hover:border-[#9B8CFF]">Back to index</button></div>
+</article>`;
+  };
+  const initBA=root=>{
+    const w=root.querySelector("[data-ba]");if(!w)return;
+    const L=w.querySelector("[data-ba-after]"),F=w.querySelector("iframe"),Hd=w.querySelector("[data-ba-handle]"),K=w.querySelector("[data-ba-knob]"),cmp=root.querySelector("[data-ba-cmp]"),F2=cmp.querySelector("iframe"),sw=root.querySelector("[data-ba-switch]"),th=root.querySelector("[data-ba-thumb]");
+    let theme="light";
+    root.querySelectorAll("[data-lx-sweep]").forEach(b=>b.addEventListener("click",()=>{const t=b.closest(".lx-halo").querySelector(".lx-trail");t.replaceWith(t.cloneNode(true))}));
+    const SUN='<svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="#050d33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',MOON='<svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="#050d33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+    const url=t=>`ai/lumen/index.html?t=${t}#/home?theme=${t}`;
+    const hideBar=f=>{try{const d=f.contentDocument,s=d.createElement("style");s.textContent=":root{--dev-bar-height:0px!important}.dev-bar{display:none!important}";d.head.appendChild(s)}catch(e){}};
+    F.addEventListener("load",()=>hideBar(F));F2.addEventListener("load",()=>hideBar(F2));
+    const set=n=>{const v=Math.max(0,Math.min(100,Math.round(n)));L.style.clipPath=`inset(0 0 0 ${v}%)`;Hd.style.left=K.style.left=v+"%";K.setAttribute("aria-valuenow",v);K.setAttribute("aria-valuetext",v+"% before");w._v=v};
+    const fit=()=>{if(w.clientWidth){const s=w.clientWidth/1440;F.style.transform=`scale(${s})`;w.style.height=(1100*s)+"px"}cmp.querySelectorAll("[data-ba-box]").forEach(b=>{if(!b.clientWidth)return;const t=b.clientWidth/1440;b.style.height=(1100*t)+"px";const f=b.querySelector("iframe");if(f)f.style.transform=`scale(${t})`})};
+    if(window.ResizeObserver)new ResizeObserver(fit).observe(root);fit();set(50);
+    const mv=e=>{const r=w.getBoundingClientRect();set((e.clientX-r.left)/r.width*100)};
+    w.addEventListener("pointerdown",e=>{w.setPointerCapture(e.pointerId);mv(e)});
+    w.addEventListener("pointermove",e=>{if(w.hasPointerCapture(e.pointerId))mv(e)});
+    K.addEventListener("keydown",e=>{const st=e.shiftKey?10:5,v=w._v;if(e.key==="ArrowLeft"||e.key==="ArrowDown")set(v-st);else if(e.key==="ArrowRight"||e.key==="ArrowUp")set(v+st);else if(e.key==="Home")set(0);else if(e.key==="End")set(100);else return;e.preventDefault()});
+    sw.addEventListener("click",()=>{theme=theme==="light"?"dark":"light";sw.setAttribute("aria-checked",theme==="dark");th.style.transform=theme==="dark"?"translateX(24px)":"";th.innerHTML=theme==="dark"?MOON:SUN;F.src=url(theme);if(F2.dataset.on)F2.src=url(theme)});
+    root.querySelectorAll("[data-ba-mode]").forEach(b=>b.addEventListener("click",()=>{
+      const side=b.dataset.baMode==="side";
+      w.parentElement.style.display=side?"none":"block";cmp.style.display=side?"grid":"none";
+      root.querySelectorAll("[data-ba-mode]").forEach(x=>{const on=x===b;x.setAttribute("aria-pressed",on);x.className="rounded-full px-4 py-2 text-sm font-semibold "+(on?"bg-white text-[#050d33]":"text-white/80")});
+      if(side&&!F2.dataset.on){F2.dataset.on=1;F2.src=url(theme)}
+      fit();
+    }));
+  };
+  const initScan=root=>{
+    const box=root.querySelector("[data-scan]");if(!box)return;
+    const F=box.querySelector("iframe");
+    const hideBar=()=>{try{const d=F.contentDocument,s=d.createElement("style");s.textContent=":root{--dev-bar-height:0px!important}.dev-bar{display:none!important}";d.head.appendChild(s)}catch(e){}};
+    F.addEventListener("load",hideBar);
+    const start=()=>{if(!F.src)F.src=F.dataset.src};
+    if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();start()}},{threshold:.35});io.observe(box)}else start();
+    const fit=()=>{if(!box.clientWidth)return;const s=box.clientWidth/1440;F.style.transform=`scale(${s})`;box.style.height=(1000*s)+"px"};
+    if(window.ResizeObserver)new ResizeObserver(fit).observe(box);fit();
+    root.querySelectorAll("[data-scan-case]").forEach(b=>b.addEventListener("click",()=>{
+      root.querySelectorAll("[data-scan-case]").forEach(x=>{const on=x===b;x.setAttribute("aria-pressed",on);x.className="rounded-full px-4 py-2 text-sm font-semibold "+(on?"bg-white text-[#050d33]":"text-white/80")});
+      F.src=`ai/lumen/index.html?r=${Date.now()}#/pagar?case=${b.dataset.scanCase}&autoplay=1&theme=light`;
+    }));
+  };
+  const lumen=a=>{
+    const parts={},sec=(h,b)=>{parts[h]=b;return ""};
+    const ch=(n,eyebrow,title,body)=>`<div class="mt-20"><p class="text-sm font-semibold uppercase tracking-widest text-[#9B8CFF]">${eyebrow}</p><h2 class="mt-2 text-2xl font-bold md:text-3xl">${title}</h2>${body}</div>`;
+    const order=()=>{const g=k=>parts[k]||"";return [
+      ch("01","Why it exists","The challenge",g("Context")+`<h3 class="mt-10 text-lg font-semibold">How I used AI</h3>`+g("How I used AI")),
+      ch("02","Everything starts here","Foundations: tokens and components",g("Tokens and components: what matters most")),
+      ch("03","Light for communicate","Lux components",g("Lux components")),
+      ch("04","The system under stress","Scan Flows",g("Scan Flows")),
+      ch("05","The tension in the process","What the AI got wrong and what I learned",g("What the AI got wrong and how I fixed it")+`<h3 class="mt-10 text-lg font-semibold">Key insights</h3>`+g("Key insights")),
+      ch("06","The outcome","Results",g("Results"))
+    ].join("\n")};
+    const slot=(t,d)=>`<div class="flex aspect-video w-full flex-col items-center justify-center rounded-3xl border border-dashed border-[#9B8CFF]/50 bg-[#542FF5]/10 p-6 text-center" data-placeholder="${t}"><span class="rounded-full border border-[#9B8CFF]/40 px-3 py-1 text-xs font-semibold text-[#9B8CFF]">PLACEHOLDER</span><p class="mt-4 text-lg font-semibold">${t}</p><p class="mt-1 max-w-md text-sm text-white/50">${d}</p></div>`;
+    return `<div class="sticky top-0 z-10 border-b border-white/10 bg-[#050d33]/60 backdrop-blur-xl"><div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4"><button data-ai-close class="mag rounded-full border border-white/20 px-6 py-3 text-sm font-semibold transition-colors hover:border-[#9B8CFF]">← Back to index</button><span class="hidden text-sm text-white/50 sm:block">${a.chip}</span></div></div>
+<article class="mx-auto max-w-6xl px-5 pb-24 pt-12 text-white">
+<h1 class="text-4xl font-bold md:text-6xl">${a.n}</h1>
+<p class="mt-5 max-w-3xl text-lg leading-relaxed text-white/70">${a.line}</p>
+<div class="mt-8"><a href="${a.url}" target="_blank" rel="noopener" class="mag inline-block rounded-full bg-[#542FF5] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-[#050d33]">View finished project →</a></div>
+<div class="mt-10"><div class="mb-3 flex flex-wrap items-center justify-between gap-3"><p class="text-sm text-white/60"><span class="font-semibold text-white">Before</span> on the left, <span class="font-semibold text-[#9B8CFF]">after</span> on the right, the live Home. Same layout, new tokens and components.</p><div class="flex flex-wrap items-center gap-4"><button type="button" role="switch" aria-checked="false" data-ba-switch class="flex items-center gap-3 rounded-full px-2 py-1 text-sm font-semibold"><span>Theme</span><span class="relative inline-block h-8 w-14 rounded-full bg-white/20"><span data-ba-thumb class="absolute left-1 top-1 grid h-6 w-6 place-items-center rounded-full bg-white transition-transform"><svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="#050d33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></span></button><div role="group" aria-label="Comparison mode" class="flex rounded-full border border-white/15 bg-white/5 p-1"><button type="button" data-ba-mode="split" aria-pressed="true" class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-[#050d33]">Split</button><button type="button" data-ba-mode="side" aria-pressed="false" class="rounded-full px-4 py-2 text-sm font-semibold text-white/80">Compare</button></div></div></div>
+<div data-ba-wrap class="relative"><div data-ba class="relative w-full select-none overflow-hidden rounded-3xl border border-white/10 bg-white" style="touch-action:pan-y"><img src="ai/lumen-home.webp" alt="Home before: the original screen" class="absolute inset-0 h-full w-full object-cover"><div data-ba-after class="absolute inset-0"><iframe src="ai/lumen/index.html#/home?theme=light" title="Home after, live" width="1440" height="1100" tabindex="-1" style="border:0;transform-origin:top left;position:absolute;top:0;left:0"></iframe></div><span data-ba-handle class="pointer-events-none absolute inset-y-0 w-0.5 bg-[#050d33]" aria-hidden="true"></span><div data-ba-knob role="slider" tabindex="0" aria-label="Move the divider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% before" class="absolute top-1/2 z-10 grid h-10 w-10 -translate-x-1/2 -translate-y-1/2 cursor-ew-resize place-items-center rounded-full bg-[#050d33] text-white shadow-lg ring-2 ring-white/70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9B8CFF]" style="left:50%"><svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 8-4 4 4 4M14 8l4 4-4 4"/></svg></div></div></div>
+<div data-ba-cmp class="gap-4 md:grid-cols-2" style="display:none"><figure><div data-ba-box class="relative w-full overflow-hidden rounded-3xl border border-white/10 bg-white"><img src="ai/lumen-home.webp" alt="Home before: the original screen" class="absolute inset-0 h-full w-full object-cover"></div></figure><figure><div data-ba-box class="relative w-full overflow-hidden rounded-3xl border border-white/10 bg-white"><iframe title="Home after, live" width="1440" height="1100" tabindex="-1" style="border:0;transform-origin:top left;position:absolute;top:0;left:0"></iframe></div></figure></div></div>
+${sec("Context",`<div class="mt-5 max-w-3xl space-y-4 leading-relaxed text-white/70"><p>A design system created to raise the level of the one the team already had, using AI across the whole process. The focus is the platform Admin.</p><p>It could have solved the current product without touching its layout or data. But while building it I saw that the same information could do more: transformed so users make better-informed decisions.</p><p>Accessibility was mandatory: color use and text contrast, keyboard navigation checked before any new component, and reduced motion, set in the navbar settings, which affects the complex components.</p></div>`)}
+${sec("How I used AI",`<div class="mt-6 grid gap-4 md:grid-cols-3">${card3("1 · Plan and ideate","From the first stage: understanding the problem, defining the scope and exploring ideas.")}${card3("2 · Design Sprint","A format of a few days, testing and iterating across more than one artifact.")}${card3("3 · Ship as a product","A GitHub project that more people on the design and development teams can use.")}</div>`)}
+${sec("Scan Flows",`<p class="mt-5 max-w-3xl leading-relaxed text-white/70">Existing flows rebuilt with the new components, staged case by case to test every scenario. The example is an invoice payment where the AI reads a supplier invoice.</p><div class="mt-6 flex flex-wrap gap-2" role="group" aria-label="Invoice case"><button type="button" data-scan-case="a" aria-pressed="true" class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-[#050d33]">Correct</button><button type="button" data-scan-case="b" aria-pressed="false" class="rounded-full px-4 py-2 text-sm font-semibold text-white/80">Unsure</button><button type="button" data-scan-case="c" aria-pressed="false" class="rounded-full px-4 py-2 text-sm font-semibold text-white/80">Misread</button><button type="button" data-scan-case="unreadable" aria-pressed="false" class="rounded-full px-4 py-2 text-sm font-semibold text-white/80">Unreadable</button></div><div data-scan class="relative mt-4 w-full overflow-hidden rounded-3xl border border-white/10 bg-white"><iframe data-src="ai/lumen/index.html#/pagar?case=a&autoplay=1&theme=light" title="Scan Flows, live" width="1440" height="1000" style="border:0;transform-origin:top left;position:absolute;top:0;left:0"></iframe></div>`)}
+${sec("What the AI got wrong and how I fixed it",`<div class="mt-6 grid gap-4 md:grid-cols-2">${card3("Little flexibility on complex components","I built them part by part, validating each visually and stress-testing it at different resolutions. Example: number cards that resize their text to fit and, when needed, change size completely.")}${card3("Overwritten styles","During exploration the AI rewrote styles instead of using our tokens and semantic colors. I set up a workflow: every new section or component is validated to use the styles available in the design system.")}${card3("Reported as working without looking","A rotating halo and a black disc behind the AI mark were both reported as fixed from a screenshot. They were not: the cause only showed in the computed styles in the browser.")}${card3("Focus and motion slipped through","Accepting a suggestion dropped keyboard focus to the top of the page, and the Home numbers still jumped from zero with reduced motion on. Both were fixed by hand after testing with the keyboard and the system setting.")}</div>`)}
+${sec("Key insights",`<div class="mt-6 grid gap-4 md:grid-cols-3">${card3("Accessibility as a rule","Making contrast, keyboard navigation and reduced motion mandatory shaped every component from the start.")}${card3("Small parts over big prompts","Complex components came out right when built step by step and checked visually.")}${card3("Guardrails keep AI on-system","A validation workflow made the AI use the tokens instead of inventing styles.")}</div>`)}
+${sec("Tokens and components: what matters most",`<div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">${(()=>{const T="rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur",chip="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-white/80",tag=(t,bg,fg)=>`<span style="display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:9999px;background:${bg};color:${fg};font:600 12px/1 Montserrat,system-ui,sans-serif">${t}</span>`;return `<div class="${T} flex flex-col sm:col-span-2 lg:row-span-2"><div><p class="text-sm text-white/50">Tokens</p><p class="mt-2 text-4xl font-bold md:text-5xl"><span class="text-[#9B8CFF]">107 + 294</span></p><p class="mt-3 max-w-md text-sm leading-relaxed text-white/70">Primitives hold raw values; semantic tokens give them meaning in light and dark. One tokens.json is the only source, and the build fails on a broken reference.</p></div><div class="mt-auto flex flex-wrap items-center gap-2 pt-8 text-xs"><span class="${chip}">lumenBlue.500</span><span class="text-white/40">→</span><span class="${chip}">fg.link</span><span class="text-white/40">→</span><span class="flex items-center gap-2"><span style="width:28px;height:28px;border-radius:8px;background:#0853B6;border:1px solid rgba(255,255,255,.3)" title="light #0853B6"></span><span style="width:28px;height:28px;border-radius:8px;background:#8DB9FC" title="dark #8DB9FC"></span></span><span class="text-white/50">light / dark</span></div><div class="mt-4"><p class="mb-1 text-xs text-white/50">Primitive ramp</p><div class="flex overflow-hidden rounded-2xl border border-white/10"><span style="flex:1;height:44px;background:#050D33"></span><span style="flex:1;height:44px;background:#0853B6"></span><span style="flex:1;height:44px;background:#1F76FF"></span><span style="flex:1;height:44px;background:#542FF5"></span><span style="flex:1;height:44px;background:#9B8CFF"></span><span style="flex:1;height:44px;background:#8DB9FC"></span></div></div></div>
+<div class="${T}"><p class="text-sm text-white/50">Contrast gate</p><p class="mt-2 text-3xl font-bold"><span class="text-[#9B8CFF]">165/165</span></p><p class="mt-2 text-sm leading-relaxed text-white/70">pairs pass WCAG 2.2 AA, checked in the build.</p><div class="mt-4 flex items-center justify-between rounded-2xl px-3 py-2 text-xs font-semibold" style="background:#86EA63;color:#011131"><span>Aa</span><span>12.40:1</span></div></div>
+<div class="${T}"><p class="text-sm text-white/50">Web + iOS</p><p class="mt-2 text-3xl font-bold"><span class="text-[#9B8CFF]">1 source</span></p><p class="mt-2 text-sm leading-relaxed text-white/70">CSS and a Swift file, each iOS difference noted.</p><p class="mt-4"><span class="${chip} font-mono">LuxTokens.swift</span></p></div>
+<div class="${T} sm:col-span-2"><div class="flex flex-wrap items-baseline justify-between gap-2"><p class="text-sm text-white/50">Components</p><p class="text-xs text-white/50">19 atoms · 13 molecules · 14 organisms</p></div><p class="mt-2 text-3xl font-bold"><span class="text-[#9B8CFF]">46</span></p><div class="mt-4 rounded-2xl p-4" style="background:#F3F5F8"><div class="flex flex-wrap items-center gap-2"><span style="display:inline-flex;align-items:center;height:36px;padding:0 18px;border-radius:9999px;background:#86EA63;color:#011131;font:600 13px/1 Montserrat,system-ui,sans-serif">Pagar a proveedor</span><span style="display:inline-flex;align-items:center;height:36px;padding:0 18px;border-radius:9999px;border:1px solid #011131;color:#011131;font:600 13px/1 Montserrat,system-ui,sans-serif">Nueva tarjeta</span><span style="position:relative;display:inline-block;width:40px;height:24px;border-radius:9999px;background:#011131" role="img" aria-label="Switch on"><span style="position:absolute;top:2px;left:18px;width:20px;height:20px;border-radius:9999px;background:#F3F5F8"></span></span></div><div class="mt-3 flex flex-wrap gap-2">${tag("Conciliado","#CFF1CF","#125800")}${tag("Sin comprobante","#FFF5D0","#6B3B00")}${tag("Vencido","#FFDBDB","#890619")}${tag("En curso","#CAEAFF","#004F77")}</div></div></div>
+<div class="${T} sm:col-span-2 lg:col-span-3"><p class="text-sm text-white/50">Intelligence light</p><p class="mt-2 max-w-xl text-sm leading-relaxed text-white/70">A green, blue and yellow gradient replaced the old purple one. It has its own yellow, separate from warning, and six motion tokens give the AI one vocabulary.</p><div class="mt-4 h-3 w-full rounded-full" style="background:linear-gradient(90deg,#FFD54A,#86EA63,#AAC2FE,#0853B6)"></div><div class="mt-4 flex flex-wrap gap-2"><span class="${chip} font-mono">reveal 320ms</span><span class="${chip} font-mono">stagger 80ms</span><span class="${chip} font-mono">pulse 1600ms</span><span class="${chip} font-mono">scan 2400ms</span><span class="${chip} font-mono">sweep 1400ms</span><span class="${chip} font-mono">orbit 3200ms</span></div></div>
+<div class="${T}"><p class="flex items-center gap-2 text-sm text-white/50"><svg viewBox="0 0 24 24" class="h-4 w-4 shrink-0 text-[#9B8CFF]" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg><span>Safety net</span></p><p class="mt-2 text-sm leading-relaxed text-white/70">CLAUDE.md rules, an AI log of every correction, a validation skill that checks components too, and a build that runs:</p><p class="mt-3 text-xs leading-relaxed text-white/60 font-mono">tokens → contrast → types → tests → build</p></div>`})()}</div>`)}
+${sec("Lux components",`<style>.lx-halo{--r:24px;position:relative;border-radius:var(--r);isolation:isolate;display:inline-block}.lx-box{display:grid;place-items:center;width:140px;height:64px;border:0;border-radius:var(--r);background:var(--lx-bg,#0d1b52);color:var(--lx-fg,#fff);font:600 13px/1 Montserrat,system-ui,sans-serif}.lx-ring,.lx-trail{position:absolute;inset:0;z-index:2;padding:1.5px;border-radius:inherit;pointer-events:none;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}.lx-ring{padding:1px;background:conic-gradient(#FFD54A,#86EA63,#AAC2FE,#0853B6,#FFD54A);opacity:.56}.lx-trail{overflow:hidden}.lx-beam{position:absolute;top:50%;left:50%;width:150%;min-height:150%;aspect-ratio:1;background:conic-gradient(transparent 0deg,#FFD54A 60deg,#86EA63 100deg,#AAC2FE 135deg,#0853B6 160deg,#FFF 176deg,transparent 194deg);transform:translate(-50%,-50%) rotate(0deg)}.lx-glow{position:absolute;inset:0;z-index:-1;border-radius:inherit;box-shadow:0 0 24px 0 rgba(8,83,182,.24),0 0 56px 0 rgba(134,234,99,.22)}.lx-sweep .lx-trail{opacity:0;animation:lx-fade 1400ms cubic-bezier(.2,0,0,1) backwards}.lx-sweep .lx-beam{animation:lx-turn 1400ms cubic-bezier(.45,0,.1,1) backwards}@keyframes lx-fade{0%,80%{opacity:1}100%{opacity:0}}@keyframes lx-turn{from{transform:translate(-50%,-50%) rotate(-90deg)}to{transform:translate(-50%,-50%) rotate(270deg)}}.lx-orbit .lx-beam{animation:lx-orbit 3200ms linear infinite}.lx-orbit .lx-glow{animation:lx-breathe 1600ms cubic-bezier(.2,0,0,1) infinite alternate}@keyframes lx-orbit{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}@keyframes lx-breathe{from{opacity:.6}to{opacity:1}}@media (prefers-reduced-motion:reduce){.lx-orbit .lx-beam,.lx-orbit .lx-glow,.lx-sweep .lx-beam,.lx-sweep .lx-trail{animation:none}.lx-orbit .lx-trail,.lx-sweep .lx-trail{opacity:0}}</style><div class="mt-5 max-w-3xl space-y-4 leading-relaxed text-white/70"><p>The Components page of the site is a catalog. Each component is a specimen with a short note on what it does and when to use it, shown in light and dark, so designers and developers see the real thing and not a picture of it.</p><p>Halo is one of the components I added to Lux. It is Lumen as light: the brand gradient drawn as a ring around what the AI made, plus a beam that travels along that edge only when there is a reason. It is decoration, so what the AI did is always said in text too, and with reduced motion it keeps the ring and drops the travel.</p></div><div class="mt-8 rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur"><div class="flex items-center gap-3"><h3 class="text-lg font-semibold">Halo</h3></div><p class="mt-2 text-sm text-white/60">Rest: Lumen touched this. Sweep: Lumen just finished (replays on click). Orbit: a loop, wherever it's used.</p><div class="mt-6 grid gap-4 md:grid-cols-2">${[["Light","#F3F5F8","#FFFFFF","#011131","#5F646B","transparent"],["Dark","#000D24","#0D182D","#FFFFFF","#8A919E","rgba(255,255,255,.1)"]].map(([n,bg,box,fg,lab,bd])=>`<div class="rounded-3xl p-6" style="background:${bg};--lx-bg:${box};--lx-fg:${fg};border:1px solid ${bd}"><p class="text-xs font-semibold" style="color:${lab}">${n}</p><div class="flex flex-wrap items-center justify-center gap-4 py-6"><div class="lx-halo"><span class="lx-box">Rest</span><span class="lx-ring"></span></div><div class="lx-halo lx-sweep"><span class="lx-glow"></span><button type="button" data-lx-sweep class="lx-box" style="cursor:pointer">Sweep<span class="sr-only">, replay</span></button><span class="lx-ring"></span><span class="lx-trail"><span class="lx-beam"></span></span></div><div class="lx-halo lx-orbit"><span class="lx-glow"></span><span class="lx-box">Orbit</span><span class="lx-ring"></span><span class="lx-trail"><span class="lx-beam"></span></span></div></div></div>`).join("")}</div></div>`)}
+${sec("Results",`<div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">${metric("Sprint","4 days","From planning to tested components")}${metric("Components","18 → 46","Documented in the kit, built in code")}${metric("Intelligence","8","Components that show what Lumen knows and how sure it is")}${metric("Built with","Claude + GitHub","Designed and shipped with a usage guide")}</div>`)}
+${order()}
+<div class="mt-16 flex flex-wrap gap-3"><a href="${a.url}" target="_blank" rel="noopener" class="mag rounded-full bg-[#542FF5] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-[#050d33]">View project →</a><button data-ai-close class="mag rounded-full border border-white/20 px-6 py-3 text-sm font-semibold hover:border-[#9B8CFF]">Back to index</button></div>
+</article>`;
+  };
+  const open=(id,fromHash)=>{
+    const a=AI.find(x=>x.id===id);if(!a)return;
+    ov2.innerHTML=detail(a);if(a.init)a.init(ov2);ov2.style.display="block";ov2.scrollTop=0;document.body.style.overflow="hidden";
+    if(!fromHash)location.hash=id;
+  };
+  const close=fromHash=>{
+    if(ov2.style.display==="none")return;
+    ov2.style.display="none";ov2.innerHTML="";document.body.style.overflow="";
+    if(!fromHash&&AI.some(x=>"#"+x.id===location.hash))history.replaceState(null,"",location.pathname+location.search+"#work");
+  };
+  const sync=()=>{const id=location.hash.slice(1);AI.some(x=>x.id===id)?open(id,true):close(true)};
+  document.addEventListener("click",e=>{
+    const o=e.target.closest("[data-ai]");if(o){open(o.dataset.ai);return}
+    if(e.target.closest("[data-ai-close]"))close();
+  });
+  addEventListener("keydown",e=>{if(e.key==="Escape"&&!lb.classList.contains("open"))close()},true);
+  addEventListener("hashchange",sync);sync();
+})();
+addEventListener("keydown",e=>{if(e.key==="Escape")lb.classList.contains("open")?lb.classList.remove("open"):closeCase()});
+
+/* Magnetic buttons + 3D tilt (mouse only) */
+let cur=null;const reset=()=>cur&&gsap.to(cur,{x:0,y:0,rotationX:0,rotationY:0,duration:.6,ease:"elastic.out(1,.4)"});
+document.addEventListener("pointermove",e=>{
+  if(e.pointerType!=="mouse")return;
+  const t=e.target.closest(".tilt");
+  if(cur&&cur!==t)reset();cur=t;if(!t)return;
+  const r=t.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;
+  gsap.to(t,{rotationY:px*12,rotationX:-py*12,transformPerspective:900,duration:.4});
+});
+
+/* Interactive dot grid background (custom canvas, no dependencies) */
+(()=>{
+  const cv=$("#bg"),x=cv.getContext("2d"),still=matchMedia("(prefers-reduced-motion:reduce)").matches,touch=matchMedia("(hover:none)").matches;
+  const RAD=150,PUSH=14,WV=280,M={x:0,y:0,on:false};
+  let D=[],W=0,H=0,run=false,waves=[];
+  const kick=()=>{if(!run){run=true;requestAnimationFrame(tick)}};
+  function build(){
+    const r=Math.min(devicePixelRatio||1,2),gap=innerWidth<640?40:32;
+    W=innerWidth;H=innerHeight;cv.width=W*r;cv.height=H*r;x.setTransform(r,0,0,r,0,0);D=[];
+    for(let cy=gap/2;cy<H;cy+=gap)for(let cx=gap/2;cx<W;cx+=gap)D.push({cx,cy,ox:0,oy:0,vx:0,vy:0,a:0});
+    kick();
+  }
+  function tick(){
+    x.clearRect(0,0,W,H);let busy=waves.length>0;
+    waves.forEach(w=>{w.r+=6;w.k=w.s*Math.max(0,1-w.r/WV)});waves=waves.filter(w=>w.r<WV);
+    for(const d of D){
+      let tx=0,ty=0,ta=0;const dx=d.cx-M.x,dy=d.cy-M.y,m=Math.hypot(dx,dy)||1;
+      if(M.on&&m<RAD){const f=(1-m/RAD)**2;tx=dx/m*PUSH*f;ty=dy/m*PUSH*f;ta=f}
+      for(const w of waves){
+        const wx=d.cx-w.x,wy=d.cy-w.y,wd=Math.hypot(wx,wy)||1,e=1-Math.abs(wd-w.r)/40;
+        if(e>0){const k=e*w.k;tx+=wx/wd*18*k;ty+=wy/wd*18*k;ta=Math.max(ta,k)}
+      }
+      d.vx=(d.vx+(tx-d.ox)*.12)*.78;d.vy=(d.vy+(ty-d.oy)*.12)*.78;d.ox+=d.vx;d.oy+=d.vy;d.a+=(ta-d.a)*.14;
+      if(Math.abs(d.vx)+Math.abs(d.vy)+Math.abs(tx-d.ox)+Math.abs(ty-d.oy)+Math.abs(ta-d.a)>.02)busy=true;
+      const a=d.a;
+      x.fillStyle=`rgba(${255-171*a|0},${255-208*a|0},${255-10*a|0},${.2+.75*a})`;
+      x.beginPath();x.arc(d.cx+d.ox,d.cy+d.oy,1.5+a*1.6,0,6.283);x.fill();
+    }
+    run=busy;if(busy)requestAnimationFrame(tick);
+  }
+  if(!still){
+    addEventListener("pointermove",e=>{if(e.pointerType==="touch")return;M.x=e.clientX;M.y=e.clientY;M.on=true;kick()});
+    document.documentElement.addEventListener("mouseleave",()=>{M.on=false;kick()});
+    addEventListener("pointerdown",e=>{waves.push({x:e.clientX,y:e.clientY,r:0,s:1,k:1});kick()});
+    if(touch)setInterval(()=>{if(!document.hidden){waves.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:0,s:.6,k:.6});kick()}},5000);
+  }
+  addEventListener("resize",build);build();
+})();
+</script>
+</body>
+</html>
